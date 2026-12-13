@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-ownd: "Cutive Mono", "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  }
+
+  body {
+    font-family: var(--font-ownd);
+    color: #2f2e2b;
+    background-color: #fcfbfa;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: 0.04em;
+  }
+}
+
+.u-font {
+  font-family: "Cutive Mono", "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+}
+
+.u-site-clr {
+  color: #2b2a27;
+}
+
+.u-txt-clr {
+  color: #2f2e2b;
+}
+
+.u-txt-clr--lv2 {
+  color: #7a766e;
+}
+
+.u-nav-clr {
+  color: #636058;
+}
+
+.u-nav-clr:hover {
+  color: #1f1e1c;
+}
+
+/* Organic, stylish, tactile button */
+.btn__item {
+  box-sizing: border-box;
+  display: inline-block;
+  border: 1px solid #d4cdbf;
+  background-color: #ffffff;
+  color: #4a463e;
+  text-align: center;
+  min-width: 200px;
+  max-width: 380px;
+  padding: 13px 30px;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  font-family: var(--font-ownd);
+  border-radius: 4px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.btn__item:hover {
+  background-color: #f5f2eb;
+  color: #201f1c;
+  border-color: #a8a092;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transform: translateY(-1px);
+}
+
+.btn__item--active {
+  border-color: #72b1b3;
+  color: #3b7476;
+  background-color: #f2f8f8;
+}
+
+/* Organic Photo Framing - Art Gallery Print Feel */
+.organic-photo {
+  border-radius: 6px;
+  border: 1px solid #ede7de;
+  box-shadow: 0 6px 24px -4px rgba(45, 38, 25, 0.05);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.organic-photo:hover {
+  box-shadow: 0 10px 32px -4px rgba(45, 38, 25, 0.08);
+}
+
+/* Generous, relaxed reading prose */
+.organic-prose {
+  line-height: 2.7;
+  letter-spacing: 0.06em;
+  color: #444039;
+}
+
+/* Editorial Photo Frame Container */
+.photo-container-landscape {
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.photo-container-portrait {
+  max-width: 330px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.photo-container-detail {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Subtle fadeIn */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

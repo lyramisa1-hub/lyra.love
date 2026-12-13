@@ -1,0 +1,6 @@
+{
+  "name": "Lyra / Blessing of Life",
+  "description": "いのちを祝おう。いのちを歌おう。Lyraが提供しているオーラソーマ、マウイツアー、個人セッション、遠隔チューニング、聖なる性（Red Tent）の公式ウェブサイト。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
