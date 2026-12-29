@@ -1,5 +1,6 @@
 import React from 'react';
 import { SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
 
 interface MauiPageProps {
   onOpenBooking: (serviceName?: string) => void;
@@ -20,10 +21,11 @@ export const MauiPage: React.FC<MauiPageProps> = ({ onOpenBooking, lang = 'ja' }
             Maui
           </h1>
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiHeroImage}
               alt="Maui"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -61,10 +63,10 @@ export const MauiPage: React.FC<MauiPageProps> = ({ onOpenBooking, lang = 'ja' }
 
         {/* Photo 2: Rainbow */}
         <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src={SITE_META.mauiRainbowImage}
             alt="Maui Rainbow"
-            referrerPolicy="no-referrer"
+            variant="landscape"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -158,10 +160,10 @@ export const MauiPage: React.FC<MauiPageProps> = ({ onOpenBooking, lang = 'ja' }
         {/* 2. マウイ暮らしのおすそわけ */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiDailyImage}
               alt="Maui Daily Life"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -195,10 +197,10 @@ export const MauiPage: React.FC<MauiPageProps> = ({ onOpenBooking, lang = 'ja' }
         {/* 3. マウイリトリート */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiRetreatImage}
               alt="Maui Retreat"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -258,10 +260,11 @@ const MauiPageEn: React.FC<MauiPageProps> = ({ onOpenBooking }) => {
             Maui
           </h1>
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiHeroImage}
               alt="Maui"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -298,10 +301,10 @@ const MauiPageEn: React.FC<MauiPageProps> = ({ onOpenBooking }) => {
 
         {/* Photo 2: Rainbow */}
         <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src={SITE_META.mauiRainbowImage}
             alt="Maui Rainbow"
-            referrerPolicy="no-referrer"
+            variant="landscape"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -388,10 +391,10 @@ const MauiPageEn: React.FC<MauiPageProps> = ({ onOpenBooking }) => {
         {/* 2. Sharing Maui Daily Life */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiDailyImage}
               alt="Maui Daily Life"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -425,10 +428,10 @@ const MauiPageEn: React.FC<MauiPageProps> = ({ onOpenBooking }) => {
         {/* 3. Maui Retreat */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.mauiRetreatImage}
               alt="Maui Retreat"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>

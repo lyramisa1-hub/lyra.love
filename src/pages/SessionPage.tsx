@@ -1,5 +1,7 @@
 import React from 'react';
 import { SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
+import { LiteYouTube } from '../components/LiteYouTube';
 
 interface SessionPageProps {
   onNavigate: (pageId: string) => void;
@@ -23,10 +25,11 @@ export const SessionPage: React.FC<SessionPageProps> = ({ onNavigate, onOpenBook
 
           {/* First Photo: Exact URL from the original site */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/74f853e19e07ba3264ac6609d3206b9e_9ec27a23349a9ef788a7aa129a7b67d9.jpg"
               alt="Private Session"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -64,10 +67,10 @@ export const SessionPage: React.FC<SessionPageProps> = ({ onNavigate, onOpenBook
         {/* オーラソーマとは */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/96b9a57ffdad76cf987002dd0370171d_83ce606065757c22660adf270850031c.jpg"
               alt="Aura-Soma bottles"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -99,10 +102,10 @@ export const SessionPage: React.FC<SessionPageProps> = ({ onNavigate, onOpenBook
             {/* Menu 1 */}
             <div className="space-y-6">
               <div className="photo-container-detail my-8 sm:my-10 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/33895866ea6701c0565478371c39597c_99d9b9d890db16f4db4a930d6d2a41e5.jpg"
                   alt="Online Session"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -122,10 +125,10 @@ export const SessionPage: React.FC<SessionPageProps> = ({ onNavigate, onOpenBook
             {/* Menu 2 */}
             <div className="space-y-6 pt-4">
               <div className="photo-container-detail my-8 sm:my-10 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/a40022beca1428a0646bb06b35d81757_8e8a79451d99b2898b3561f5eedc902d.jpg"
                   alt="Traveling Whale with forest and lyra"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -213,22 +216,8 @@ export const SessionPage: React.FC<SessionPageProps> = ({ onNavigate, onOpenBook
             Aura-Somaミニ講座
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/jcNlRhPGcdM"
-                title="Aura-Soma ミニ講座 1"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/pSY5CKBLJ0A"
-                title="Aura-Soma ミニ講座 2"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
+            <LiteYouTube videoId="jcNlRhPGcdM" title="Aura-Soma ミニ講座 1" />
+            <LiteYouTube videoId="pSY5CKBLJ0A" title="Aura-Soma ミニ講座 2" />
           </div>
         </section>
       </div>
@@ -248,10 +237,11 @@ const SessionPageEn: React.FC<SessionPageProps> = () => {
 
           {/* First Photo */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/74f853e19e07ba3264ac6609d3206b9e_9ec27a23349a9ef788a7aa129a7b67d9.jpg"
               alt="Private Session"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -287,10 +277,10 @@ const SessionPageEn: React.FC<SessionPageProps> = () => {
         {/* What is Aura-Soma */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/96b9a57ffdad76cf987002dd0370171d_83ce606065757c22660adf270850031c.jpg"
               alt="Aura-Soma bottles"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -321,10 +311,10 @@ const SessionPageEn: React.FC<SessionPageProps> = () => {
           <div className="max-w-[640px] mx-auto space-y-16 text-left u-font">
             <div className="space-y-6">
               <div className="photo-container-detail my-8 sm:my-10 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/33895866ea6701c0565478371c39597c_99d9b9d890db16f4db4a930d6d2a41e5.jpg"
                   alt="Online Session"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -388,22 +378,8 @@ const SessionPageEn: React.FC<SessionPageProps> = () => {
             Aura-Soma Video Series
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/jcNlRhPGcdM"
-                title="Aura-Soma Intro 1"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/pSY5CKBLJ0A"
-                title="Aura-Soma Intro 2"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
+            <LiteYouTube videoId="jcNlRhPGcdM" title="Aura-Soma Intro 1" />
+            <LiteYouTube videoId="pSY5CKBLJ0A" title="Aura-Soma Intro 2" />
           </div>
         </section>
       </div>

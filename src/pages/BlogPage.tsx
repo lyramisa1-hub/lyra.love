@@ -1,5 +1,6 @@
 import React from 'react';
 import { BLOG_POSTS, BlogPost, SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
 
 interface BlogPageProps {
   onOpenBlog: (post: BlogPost) => void;
@@ -28,10 +29,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenBlog }) => {
               className="cursor-pointer group flex flex-col space-y-3"
             >
               <div className="aspect-[4/3] bg-[#f5f2eb] overflow-hidden rounded-[6px] border border-[#ebe5dc] shadow-xs">
-                <img
+                <OptimizedImage
                   src={SITE_META.auraSomaImage}
                   alt={post.title}
-                  referrerPolicy="no-referrer"
+                  variant="card"
                   className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500 ease-out"
                 />
               </div>

@@ -1,5 +1,7 @@
 import React from 'react';
 import { SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
+import { LiteYouTube } from '../components/LiteYouTube';
 
 interface RedTentPageProps {
   onOpenBooking: (serviceName?: string) => void;
@@ -16,10 +18,11 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
           </h1>
           {/* Photo 1: Landscape */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/ea2cb8cce3bd9c1ab8edf3ef567054dd_449f62cf208651ca995ed2f5ba36e469.jpg"
               alt="Red Tent"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -51,10 +54,10 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
 
         {/* Image 2: Portrait - balanced */}
         <div className="photo-container-portrait my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/3fff36b9c6992303f68670e03d35e3b5_2f2fcec7804afb8da5b6d993c527cac9.jpg"
             alt="Red Tent"
-            referrerPolicy="no-referrer"
+            variant="portrait"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -87,10 +90,10 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
 
         {/* Image 3: Landscape */}
         <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/70a1be29224e64bef06d3c2dbeb7c4d9_e952878096d748ef72a40c8e31f58252.jpg"
             alt="Red Tent"
-            referrerPolicy="no-referrer"
+            variant="detail"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -118,10 +121,10 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
 
         {/* Image 4: Landscape */}
         <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/d67c450a7c944888df003b1e60762bb2_5ef9c337b7274c39b61fabca9c4f2b03.jpg"
             alt="Red Tent Gathering"
-            referrerPolicy="no-referrer"
+            variant="detail"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -152,10 +155,10 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
 
         {/* Image 5: Landscape */}
         <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/211f92258eb3853e42b57ea9c9078c1d_80c19a22e5118bb852f6fcee54b25227.jpg"
             alt="Connection"
-            referrerPolicy="no-referrer"
+            variant="detail"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -227,13 +230,8 @@ export const RedTentPage: React.FC<RedTentPageProps> = () => {
           <h2 className="text-xl sm:text-2xl font-light tracking-[3px] text-[#2c2a26] u-font mb-10 sm:mb-12">
             【RedTent TV 】Vol.1 セクシャリティってなぁに？
           </h2>
-          <div className="max-w-[620px] mx-auto aspect-video bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-            <iframe
-              src="https://www.youtube.com/embed/Wvfnmb5dYc4"
-              title="RedTent TV"
-              className="w-full h-full border-0"
-              allowFullScreen
-            />
+          <div className="max-w-[620px] mx-auto">
+            <LiteYouTube videoId="Wvfnmb5dYc4" title="RedTent TV" />
           </div>
         </section>
       </div>

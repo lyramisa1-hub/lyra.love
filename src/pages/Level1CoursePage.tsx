@@ -1,6 +1,7 @@
 import React from 'react';
 import { ChevronLeft } from 'lucide-react';
 import { SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
 
 interface Level1CoursePageProps {
   onNavigate: (pageId: string) => void;
@@ -31,10 +32,11 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
             オーラソーマ®ファウンデーションコース（レベル１）
           </h1>
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/565b4d5bdea9192d0f22ff3ed099a895_f379c0c5f4f7ecd8067c1b4258be4bee.jpg"
               alt="オーラソーマ レベル１"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -58,10 +60,10 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
           </div>
 
           <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/d241bae0ca7be47147934dbb4a61bb70_1a602382ce5f6f7d5bc04bc1edad362d.jpg"
               alt="くつろぎ"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -93,10 +95,10 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
           </h2>
 
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/12e9781e17b6bf72760af78623dfd1f6_7a2386c95f1d0c62e0629a84126cd86d.jpg"
               alt="オーラソーマの基盤"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -154,18 +156,18 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-[640px] mx-auto my-12 sm:my-16">
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/128e658db645adbb764edf6ed34cd3ba_0995bbd193f307d95590f916a70621bd.jpg"
                 alt="ボトルワーク"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/b44122b1b01c59e2966eada145b9a4eb_4b9e60fd7b2db7ac65c6326aa2f09294.jpg"
                 alt="コース風景"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
@@ -212,18 +214,18 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-[640px] mx-auto my-12 sm:my-16">
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/756505efcc3c17dec526a03540a7a06c_56a9a2798574372eca945cb31b418f7a.jpg"
                 alt="レベル１ 1"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/75ef1cbaec5bac31bec5c3dd48bec198_6ca4df8325dac2bc1fd1330699592f36.jpg"
                 alt="レベル１ 2"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
@@ -239,10 +241,10 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
             ＜お客様の声＞
           </h2>
           <div className="photo-container-landscape my-8 sm:my-12 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/fae2b2b5d7f8936efbed6f78ee124b46_575f6e53b2a607fa329d66db9be09068.png"
               alt="お客様の声"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -287,10 +289,10 @@ export const Level1CoursePage: React.FC<Level1CoursePageProps> = ({
           </h2>
 
           <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/95d7a1180f3237fa1a2f00bbe3a58972_2d59f421e6d9d77dce1326ff5ca799f8.jpg"
               alt="Lyra"
-              referrerPolicy="no-referrer"
+              variant="portrait"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>

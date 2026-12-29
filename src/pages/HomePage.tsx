@@ -1,5 +1,8 @@
 import React from 'react';
 import { SITE_META, PROFILE_INFO, BLOG_POSTS, YOUTUBE_VIDEOS, BlogPost, VideoItem } from '../data/siteData';
+import { InstagramFeed } from '../components/InstagramFeed';
+import { OptimizedImage } from '../components/OptimizedImage';
+import { LiteYouTube } from '../components/LiteYouTube';
 
 interface HomePageProps {
   onNavigate: (pageId: string) => void;
@@ -12,38 +15,42 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenBlog,
 }) => {
   return (
-    <div className="w-full bg-[#fcfbfa]">
-      {/* 1. KEYVISUAL (Top Cover Banner) - object-top ensures the head is never cropped */}
-      <div className="w-full relative bg-[#f7f5f0] overflow-hidden flex justify-center border-b border-[#ede7de]">
-        <img
+    <div className="w-full bg-[#fcfbfa] relative">
+      {/* 1. KEYVISUAL (Top Cover Banner) - pinned on scroll so white content glides over it; object-top keeps head uncropped */}
+      <div className="sticky top-[54px] z-0 w-full bg-[#f7f5f0] overflow-hidden flex justify-center">
+        <OptimizedImage
           src={SITE_META.coverImage}
           alt="Lyra / Blessing of Life"
+          variant="hero"
+          priority
           className="w-full max-w-[1440px] h-auto max-h-[82vh] object-cover object-top"
         />
       </div>
 
-      {/* 2. SITE INFO BANNER */}
-      <div className="border-b border-[#ede7de] px-6 py-16 sm:py-24 text-center">
-        <h1 className="text-3xl sm:text-5xl font-light tracking-[3px] text-[#2c2a26] u-font leading-tight">
-          <a href="/" onClick={(e) => { e.preventDefault(); onNavigate('home'); }}>
-            Lyra / Blessing of Life
-          </a>
-        </h1>
-        <p className="mt-8 text-xs sm:text-[13.5px] text-[#747067] tracking-[2px] leading-[2.6] max-w-[640px] mx-auto u-font">
-          いのちを祝おう。　いのちを歌おう。<br />
-          歓びは生まれながらにしての権利なのだから。
-        </p>
-      </div>
+      {/* Sliding white content layer that rises over the pinned top photo */}
+      <div className="relative z-10 bg-[#fcfbfa] border-t border-[#ede7de] shadow-[0_-10px_30px_rgba(45,38,25,0.06)]">
+        {/* 2. SITE INFO BANNER */}
+        <div className="border-b border-[#ede7de] px-6 py-16 sm:py-24 text-center">
+          <h1 className="text-3xl sm:text-5xl font-light tracking-[3px] text-[#2c2a26] u-font leading-tight">
+            <a href="/" onClick={(e) => { e.preventDefault(); onNavigate('home'); }}>
+              Lyra / Blessing of Life
+            </a>
+          </h1>
+          <p className="mt-8 text-xs sm:text-[13.5px] text-[#747067] tracking-[2px] leading-[2.6] max-w-[640px] mx-auto u-font">
+            いのちを祝おう。　いのちを歌おう。<br />
+            歓びは生まれながらにしての権利なのだから。
+          </p>
+        </div>
 
-      {/* 3. MAIN CONTENT CONTAINER */}
-      <div className="max-w-[840px] mx-auto px-4 sm:px-6 py-16 sm:py-24 space-y-24 sm:space-y-32">
+        {/* 3. MAIN CONTENT CONTAINER */}
+        <div className="max-w-[840px] mx-auto px-4 sm:px-6 py-16 sm:py-24 space-y-24 sm:space-y-32">
         {/* SECTION 1: Aura-Soma */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.auraSomaImage}
               alt="Aura-Soma"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -72,10 +79,10 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* SECTION 2: Mother Earth Healing */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.motherEarthImage}
               alt="Mother Earth Healing"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -98,10 +105,10 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* SECTION 3: Red Tent */}
         <section className="text-center">
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.redTentImage}
               alt="Red Tent"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -136,10 +143,10 @@ export const HomePage: React.FC<HomePageProps> = ({
           </h2>
 
           <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src={SITE_META.profileImage}
               alt="Lyra"
-              referrerPolicy="no-referrer"
+              variant="portrait"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -188,10 +195,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                 className="cursor-pointer group flex flex-col space-y-3 text-left"
               >
                 <div className="aspect-[4/3] bg-[#f5f2eb] overflow-hidden rounded-[6px] border border-[#ebe5dc] shadow-xs">
-                  <img
+                  <OptimizedImage
                     src={SITE_META.auraSomaImage}
                     alt={post.title}
-                    referrerPolicy="no-referrer"
+                    variant="card"
                     className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500 ease-out"
                   />
                 </div>
@@ -223,21 +230,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <h2 className="text-2xl sm:text-3xl font-light text-[#2c2a26] tracking-[3px] u-font mb-10 sm:mb-12">
             Instagram
           </h2>
-          <div className="max-w-[270px] mx-auto my-10 sm:my-14 overflow-hidden">
-            <a
-              href={SITE_META.instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block group"
-            >
-              <img
-                src={SITE_META.instagramImage}
-                alt="Instagram @lyra_blessing"
-                referrerPolicy="no-referrer"
-                className="w-full h-auto object-cover organic-photo group-hover:scale-[1.01] transition-transform duration-300"
-              />
-            </a>
-          </div>
+          <InstagramFeed />
         </section>
 
         {/* Subtle Organic Divider */}
@@ -252,15 +245,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
             {YOUTUBE_VIDEOS.map((video) => (
               <div key={video.id} className="space-y-3">
-                <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-                  <iframe
-                    src={`https://www.youtube.com/embed/${video.youtubeId}`}
-                    title={video.title}
-                    className="w-full h-full border-0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  />
-                </div>
+                <LiteYouTube videoId={video.youtubeId} title={video.title} />
                 <p className="text-xs text-[#6a665e] u-font truncate tracking-wide">
                   {video.title}
                 </p>
@@ -268,6 +253,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             ))}
           </div>
         </section>
+        </div>
       </div>
     </div>
   );

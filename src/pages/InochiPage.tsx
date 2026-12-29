@@ -1,4 +1,5 @@
 import React from 'react';
+import { OptimizedImage } from '../components/OptimizedImage';
 
 interface InochiPageProps {
   onOpenBooking: (serviceName?: string) => void;
@@ -15,10 +16,11 @@ export const InochiPage: React.FC<InochiPageProps> = ({ onOpenBooking }) => {
           </h1>
           {/* Photo 1: Landscape */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/b2fcf4bac770afa57650974d9b751108_f4cb82345a84d5bacd5f63178836eaa2.jpg"
               alt="Bee the Peace"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -37,10 +39,10 @@ export const InochiPage: React.FC<InochiPageProps> = ({ onOpenBooking }) => {
 
         {/* Image 2: Portrait - balanced */}
         <div className="photo-container-portrait my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/9bd3ac21d72ff3c03ae0afc03309f7da_8d871ece2c4a24b4f4b8f965fa868894.jpg"
             alt="Nature relaxing"
-            referrerPolicy="no-referrer"
+            variant="portrait"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -67,10 +69,10 @@ export const InochiPage: React.FC<InochiPageProps> = ({ onOpenBooking }) => {
 
         {/* Image 3: Landscape */}
         <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/f7e298fd6c1c645346aab71c9eb10215_c4387655f96bcb580ae98aebef68bcce.jpg"
             alt="Life wisdom"
-            referrerPolicy="no-referrer"
+            variant="landscape"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -99,10 +101,10 @@ export const InochiPage: React.FC<InochiPageProps> = ({ onOpenBooking }) => {
 
         {/* Image 4: Portrait - balanced */}
         <div className="photo-container-portrait my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/6d93876798e21fe7c80f7600df3f2cf1_e22e5dafc02e0e3ada69420551641f03.jpg"
             alt="Honeybees"
-            referrerPolicy="no-referrer"
+            variant="portrait"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>
@@ -124,10 +126,10 @@ export const InochiPage: React.FC<InochiPageProps> = ({ onOpenBooking }) => {
 
         {/* Image 5: Portrait - balanced */}
         <div className="photo-container-portrait my-12 sm:my-16 overflow-hidden">
-          <img
+          <OptimizedImage
             src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/49cb13b3946e7cd106d2397332ed9396_6021258b243e90b41ddc7bac4ffebaf2.jpg"
             alt="Meditation"
-            referrerPolicy="no-referrer"
+            variant="portrait"
             className="w-full h-auto object-cover mx-auto organic-photo"
           />
         </div>

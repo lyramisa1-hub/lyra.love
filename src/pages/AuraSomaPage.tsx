@@ -1,4 +1,6 @@
 import React from 'react';
+import { OptimizedImage } from '../components/OptimizedImage';
+import { LiteYouTube } from '../components/LiteYouTube';
 
 interface AuraSomaPageProps {
   onNavigate: (pageId: string) => void;
@@ -21,10 +23,11 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
           </h1>
           {/* Photo 1: Bottle Shelf (Landscape) */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/e490d7394a28927f65ea6b4bf4fc98fc_93b21e5ca43738fba926812dc350526b.jpg"
               alt="Aura-Soma Bottles"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -61,10 +64,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
 
           {/* Photo 2: Portrait (ratio 0.67) - balanced to max-w-[330px] */}
           <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/f0728260a989c21b1de8a2917d475ea6_a8c6dcc9716ad67323fbea4f86374040.jpg"
               alt="アイを学ぶ"
-              referrerPolicy="no-referrer"
+              variant="portrait"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -98,10 +101,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
 
           {/* Photo 3: Landscape */}
           <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/613d0a449ec438f4709d12353ee09913_056d1e94ad8167fc772083b130a91e67.jpg"
               alt="Learning Aura-Soma"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -118,10 +121,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
 
           {/* Photo 4: Landscape */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/26ff5ceab0bfcbf5a0216ee3c55fea5c_b34f565a5fbf8189a34b3910633f2b1a.jpg"
               alt="Real Spirituality"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -162,10 +165,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
 
           {/* Photo 5: Equilibrium bottle */}
           <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/4261cd8ff5696f6ec0c83acd72aece42_ebeadfdfebbbd9383f001d70fd3c496f.jpg"
               alt="Equilibrium bottle"
-              referrerPolicy="no-referrer"
+              variant="detail"
               className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
             />
           </div>
@@ -188,10 +191,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </h3>
               {/* Photo 6: Portrait - balanced */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/d9d1a8adef47b40a558919dd46d8e7bc_775151a88bcf1e69722c209e76c915cd.jpg"
                   alt="Gift 1"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -225,10 +228,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </div>
               {/* Photo 7: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/bb7d8a5577776c8da661c97ebd78fc17_933478588ac96faf5fc2ae2b447b7cd7.jpg"
                   alt="Gift 1 detail"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -243,10 +246,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </h3>
               {/* Photo 8: Portrait - balanced */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/41aba2b11448dcce216b6d709b75b8b5_ca2aa7d3b728dcdd432a4cc36fa2ba1c.jpg"
                   alt="Gift 2"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -279,10 +282,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </div>
               {/* Photo 9: Landscape */}
               <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/eb8540371370430521a1b31e2d5de968_70ac3867681b3ee465e5c67442c793c7.jpg"
                   alt="Gift 2 Nature"
-                  referrerPolicy="no-referrer"
+                  variant="landscape"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -297,10 +300,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </h3>
               {/* Photo 10: Portrait - balanced */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/2db4bc2258016a48e710dfbaa3654c3d_1b2a0695715a2ac8a0179e9d5827a7f8.jpg"
                   alt="Gift 3"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -339,10 +342,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </div>
               {/* Photo 11: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/eabac8c23b26703222ffe3dca779be9e_061696adfcee3a451a870048efdad6c9.jpg"
                   alt="Gift 3 Blue bottle"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -357,10 +360,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </h3>
               {/* Photo 12: Landscape */}
               <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/a7031a375247980ae414290bd1d68d07_d8c51ecbf0ba1d7193886f448fdeadff.jpg"
                   alt="Gift 4"
-                  referrerPolicy="no-referrer"
+                  variant="landscape"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -403,10 +406,10 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
               </div>
               {/* Photo 13: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/b75c9e4fdd2d07c89b1f988977844ba2_028528eb8e62da977c222840a0ecab3d.jpg"
                   alt="Gift 4 bottle"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -465,22 +468,8 @@ export const AuraSomaPage: React.FC<AuraSomaPageProps> = ({ onNavigate, onOpenBo
             Aura-Somaミニ講座
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/jcNlRhPGcdM"
-                title="Aura-Soma ミニ講座 1"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/pSY5CKBLJ0A"
-                title="Aura-Soma ミニ講座 2"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
+            <LiteYouTube videoId="jcNlRhPGcdM" title="Aura-Soma ミニ講座 1" />
+            <LiteYouTube videoId="pSY5CKBLJ0A" title="Aura-Soma ミニ講座 2" />
           </div>
         </section>
       </div>
@@ -499,10 +488,11 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
           </h1>
           {/* Photo 1: Bottle Shelf (Landscape) */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/e490d7394a28927f65ea6b4bf4fc98fc_93b21e5ca43738fba926812dc350526b.jpg"
               alt="Aura-Soma Bottles"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -527,10 +517,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
 
           {/* Photo 4: Landscape */}
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/26ff5ceab0bfcbf5a0216ee3c55fea5c_b34f565a5fbf8189a34b3910633f2b1a.jpg"
               alt="Real Spirituality"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -550,13 +540,13 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
             </p>
           </div>
 
-          {/* Photo 5: Landscape */}
-          <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-            <img
-              src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/df74720970176c1bb18b456ce4376c99_2b0fb2c42c3dcf52a32195f0fb453fa8.jpg"
+          {/* Photo 5: Equilibrium bottle */}
+          <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
+            <OptimizedImage
+              src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/4261cd8ff5696f6ec0c83acd72aece42_ebeadfdfebbbd9383f001d70fd3c496f.jpg"
               alt="Grounded Aura-Soma"
-              referrerPolicy="no-referrer"
-              className="w-full h-auto object-cover mx-auto organic-photo"
+              variant="detail"
+              className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
             />
           </div>
         </section>
@@ -578,10 +568,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </h3>
               {/* Photo 6: Portrait */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/d9d1a8adef47b40a558919dd46d8e7bc_775151a88bcf1e69722c209e76c915cd.jpg"
                   alt="Gift 1"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -615,10 +605,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </div>
               {/* Photo 7: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/bb7d8a5577776c8da661c97ebd78fc17_933478588ac96faf5fc2ae2b447b7cd7.jpg"
                   alt="Gift 1 detail"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -633,10 +623,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </h3>
               {/* Photo 8: Portrait */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/41aba2b11448dcce216b6d709b75b8b5_ca2aa7d3b728dcdd432a4cc36fa2ba1c.jpg"
                   alt="Gift 2"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -669,10 +659,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </div>
               {/* Photo 9: Landscape */}
               <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/eb8540371370430521a1b31e2d5de968_70ac3867681b3ee465e5c67442c793c7.jpg"
                   alt="Gift 2 Nature"
-                  referrerPolicy="no-referrer"
+                  variant="landscape"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -687,10 +677,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </h3>
               {/* Photo 10: Portrait */}
               <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/2db4bc2258016a48e710dfbaa3654c3d_1b2a0695715a2ac8a0179e9d5827a7f8.jpg"
                   alt="Gift 3"
-                  referrerPolicy="no-referrer"
+                  variant="portrait"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -729,10 +719,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </div>
               {/* Photo 11: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/eabac8c23b26703222ffe3dca779be9e_061696adfcee3a451a870048efdad6c9.jpg"
                   alt="Gift 3 Blue bottle"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -747,10 +737,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </h3>
               {/* Photo 12: Landscape */}
               <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/a7031a375247980ae414290bd1d68d07_d8c51ecbf0ba1d7193886f448fdeadff.jpg"
                   alt="Gift 4"
-                  referrerPolicy="no-referrer"
+                  variant="landscape"
                   className="w-full h-auto object-cover mx-auto organic-photo"
                 />
               </div>
@@ -793,10 +783,10 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
               </div>
               {/* Photo 13: Detail */}
               <div className="photo-container-detail my-12 sm:my-16 overflow-hidden">
-                <img
+                <OptimizedImage
                   src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/b75c9e4fdd2d07c89b1f988977844ba2_028528eb8e62da977c222840a0ecab3d.jpg"
                   alt="Gift 4 bottle"
-                  referrerPolicy="no-referrer"
+                  variant="detail"
                   className="w-full h-auto object-cover mx-auto organic-photo shadow-sm"
                 />
               </div>
@@ -831,22 +821,8 @@ const AuraSomaPageEn: React.FC<AuraSomaPageProps> = ({ onNavigate }) => {
             Aura-Soma Video Series
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/jcNlRhPGcdM"
-                title="Aura-Soma Intro 1"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
-            <div className="relative aspect-video w-full bg-black rounded-[8px] overflow-hidden border border-[#ede7de] shadow-xs">
-              <iframe
-                src="https://www.youtube.com/embed/pSY5CKBLJ0A"
-                title="Aura-Soma Intro 2"
-                className="w-full h-full border-0"
-                allowFullScreen
-              />
-            </div>
+            <LiteYouTube videoId="jcNlRhPGcdM" title="Aura-Soma Intro 1" />
+            <LiteYouTube videoId="pSY5CKBLJ0A" title="Aura-Soma Intro 2" />
           </div>
         </section>
       </div>

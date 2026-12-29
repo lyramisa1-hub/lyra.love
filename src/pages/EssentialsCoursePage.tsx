@@ -1,6 +1,7 @@
 import React from 'react';
 import { ChevronLeft } from 'lucide-react';
 import { SITE_META } from '../data/siteData';
+import { OptimizedImage } from '../components/OptimizedImage';
 
 interface EssentialsCoursePageProps {
   onNavigate: (pageId: string) => void;
@@ -31,10 +32,11 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
             オーラソーマ®エッセンシャルズ プレゼンターコース
           </h1>
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/26ff5ceab0bfcbf5a0216ee3c55fea5c_b34f565a5fbf8189a34b3910633f2b1a.jpg"
               alt="オーラソーマ エッセンシャルズ"
-              referrerPolicy="no-referrer"
+              variant="landscape"
+              priority
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -65,10 +67,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
           </div>
 
           <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/f8e7f3937b500ef014fd155a9c139ed0_b398fc4cd005798af36fd9861948ceef.jpg"
               alt="オーラソーマの叡智"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -103,10 +105,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
           </h2>
 
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/7c0908aaf39fcb8a7b3a734f743e9238_92d07c66015d4e5899aa79c9717487a9.jpg"
               alt="感じる"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -134,10 +136,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
           </h2>
 
           <div className="photo-container-landscape my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/aae4f9935fca28dc030112b1f14154b8_fee3712472dc9e2185bc60b928b74e5f.jpg"
               alt="教えない学校"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -184,10 +186,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
 
           {/* Portrait photo - balanced max-w-[330px] */}
           <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/07e38ff9e80b8124245a04a910af4bff_c880f47e2bcfea620adb71270c6aef19.jpg"
               alt="ただ、在る"
-              referrerPolicy="no-referrer"
+              variant="portrait"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -230,18 +232,18 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-[640px] mx-auto my-12 sm:my-16">
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/ad87720c9cd45c1cf41098f18ead876c_8f17517e6f4137ed82aa84d83e840e34.jpg"
                 alt="エッセンシャルズ 1"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
             <div className="overflow-hidden">
-              <img
+              <OptimizedImage
                 src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/ef6d7a2240fc9946a6141d318fcccc99_c7c0e9db422869b989baa11062220bed.jpg"
                 alt="エッセンシャルズ 2"
-                referrerPolicy="no-referrer"
+                variant="card"
                 className="w-full h-auto object-cover organic-photo"
               />
             </div>
@@ -255,10 +257,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
           </div>
 
           <div className="photo-container-landscape my-12 sm:my-16 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/5b6908ca00dfcc53c99d14ead9151c91_6c71c40c490063973c23221fe16de977.jpg"
               alt="インストラクター"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -273,10 +275,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
             ＜お客様の声＞
           </h2>
           <div className="photo-container-landscape my-8 sm:my-12 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/fae2b2b5d7f8936efbed6f78ee124b46_575f6e53b2a607fa329d66db9be09068.png"
               alt="お客様の声"
-              referrerPolicy="no-referrer"
+              variant="landscape"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
@@ -321,10 +323,10 @@ export const EssentialsCoursePage: React.FC<EssentialsCoursePageProps> = ({
           </h2>
 
           <div className="photo-container-portrait my-10 sm:my-14 overflow-hidden">
-            <img
+            <OptimizedImage
               src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/543585/95d7a1180f3237fa1a2f00bbe3a58972_2d59f421e6d9d77dce1326ff5ca799f8.jpg"
               alt="Lyra"
-              referrerPolicy="no-referrer"
+              variant="portrait"
               className="w-full h-auto object-cover mx-auto organic-photo"
             />
           </div>
